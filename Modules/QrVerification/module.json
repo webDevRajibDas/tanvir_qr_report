@@ -1,0 +1,13 @@
+{
+    "name": "QrVerification",
+    "alias": "qrverification",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\QrVerification\\Providers\\QrVerificationServiceProvider"
+    ],
+    "aliases": {},
+    "files": [],
+    "requires": []
+}

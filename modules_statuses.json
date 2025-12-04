@@ -1,0 +1,7 @@
+{
+    "Post": true,
+    "Category": true,
+    "Tag": true,
+    "Menu": true,
+    "QrVerification": true
+}
